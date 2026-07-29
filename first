@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width , initial-scale=1.0">
+
+<title>my html page</title> 
+<style>
+   body{
+        color:#E292FE;
+        background-color:white;
+     }  
+</style>
+</head>
+<body>
+<!--my code is cute-->
+<h1> welcome to my website </h1>
+
+<h3 style="color:#B18CFE;">Hi,my name is joud this is my first HTML projects.</h3>
+
+<h3>about me,I am student learning HTML and web design. My goal is to learn web development and create better websites in the future.</h3> 
+
+</body>
+</html>
