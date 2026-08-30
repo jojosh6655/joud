@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة شاملة لكل أفكار HTML</title>
+    <style>
+        body { font-family: Tahoma, sans-serif; margin: 20px; line-height: 1.6; background-color: #f9f9f9; color: #333; }
+        header, nav, section, footer { background: #fff; padding: 15px; margin-bottom: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav a { margin-left: 15px; text-decoration: none; color: #0066cc; font-weight: bold; }
+        table, th, td { border: 1px solid #ccc; border-collapse: collapse; padding: 8px; text-align: center; }
+        th { background-color: #0066cc; color: white; }
+        form div { margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>the first </h1>
+        <p> html code</p>
+    </header>
+
+    <nav>
+        <strong>القائمة:</strong>
+        <a href="#text-section">النصوص</a>
+        <a href="#lists-section">القوائم</a>
+        <a href="#media-section">الوسائط</a>
+        <a href="#table-section">الجداول</a>
+        <a href="#form-section">النماذج</a>
+    </nav>
+
+    <section id="text-section">
+        <h2>أولاً: تنسيق النصوص</h2>
+        <p>نص عادي يحتوي على <strong>نص عريض (Strong)</strong>، <em>نص مائل (Emphasis)</em>، ونص <mark>محدد بلون (Mark)</mark>.</p>
+        <p>خط متوسط: <del>نص محذوف</del> | خط سفلي: <ins>نص مضاف</ins></p>
+        <blockquote>"هذا اقتباس  Blockquote."</blockquote>
+    </section>
+
+    <section id="lists-section">
+        <h2>ثانياً: القوائم (Lists)</h2>
+        <h3>قائمة نقطية (Unordered List):</h3>
+        <ul>
+            <li>العنصر الأول</li>
+            <li>العنصر الثاني</li>
+        </ul>
+
+        <h3>قائمة رقمية (Ordered List):</h3>
+        <ol>
+            <li>الخطوة الأولى</li>
+            <li>الخطوة الثانية</li>
+        </ol>
+    </section>
+
+    <section id="media-section">
+        <h2>ثالثاً: الروابط </h2>
+        <p>رابط خارجي: <a href="https://www.google.com" target="_blank">انتقل إلى جوجل</a></p>
+        
+        <h3>صورة:</h3>
+
+        <img src="https://via.placeholder.com/150" alt="صورة توضيحية" style="border-radius: 4px;">
+
+        <h3>فيديو:</h3>
+        <video width="300" controls>
+            <source src="movie.mp4" type="video/mp4">
+            متصفحك لا يدعم عرض الفيديو.
+        </video>
+    </section>
+
+    <section id="table-section">
+        <h2>رابعاً: الجداول (Tables)</h2>
+        <table style="width:100%">
+            <thead>
+                <tr>
+                    <th> (ID)</th>
+                    <th> جود</th>
+                    <th> CIS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>أحمد</td>
+                    <td>علوم حاسوب</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>سارة</td>
+                    <td>هندسة برمجيات</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="form-section">
+        <h2>خامساً: النماذج وإدخال البيانات (Forms)</h2>
+        <form action="#" method="POST">
+            <div>
+                <label for="username">joud:</label><br>
+                <input type="text" id="username" name="username" placeholder="أدخل الاسم هنا" required>
+            </div>
+
+            <div>
+                <label for="email">البريد الإلكتروني:</label><br>
+                <input type="email" id="email" name="email">
+            </div>
+
+            <div>
+                <label>الجنس:</label><br>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">ذكر</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">أنثى</label>
+            </div>
+
+            <div>
+                <label for="country">البلد:</label><br>
+                <select id="country" name="country">
+                    <option value="jo">الأردن</option>
+                    <option value="ps">فلسطين</option>
+                    <option value="eg">مصر</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="bio">نبذة عنك:</label><br>
+                <textarea id="bio" name="bio" rows="4" cols="30"></textarea>
+            </div>
+
+            <div>
+                <button type="submit">إرسال البيانات</button>
+                <button type="reset">إعادة ضبط</button>
+            </div>
+        </form>
+    </section> 
+    <footer>
+        <p>&copy; 2026حق النشر.</p>
+    </footer>
+
+</body>
+</html>
